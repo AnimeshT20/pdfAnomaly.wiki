@@ -11,5 +11,5 @@
 * learnt about some advanced libraries and uses.
 
 **25/03/2022**'
-* **Exploration and Research**
-> various tools required for pdf file scraping or to extract the data from the documents.
+_Exploration and Research_
+* various tools required for pdf file scraping or to extract the data from the documents.
