@@ -10,6 +10,6 @@
 * brushed up the python basics.
 * learnt about some advanced libraries and uses.
 
-**25/03/2022**'
-_Exploration and Research_
+**25/03/2022**
+> Exploration and Research_
 * various tools required for pdf file scraping or to extract the data from the documents.
