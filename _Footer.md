@@ -5,10 +5,10 @@
 **23/03/2022**
 * understood the problem statement a little more and the requirements of the project.   
 
-**24/03/2022**'
+**24/03/2022**
 * got a detailed description of the problem statement
 * brushed up the python basics.
 * learnt about some advanced libraries and uses.
 
 **25/03/2022**
-*(_Research_) explored various tools required for pdf file scraping or to extract the data from the documents.
+* (_Research_) explored various tools required for pdf file scraping or to extract the data from the documents.
