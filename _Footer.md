@@ -12,3 +12,12 @@
 
 **26/03/2022**
 * (_Research_) explored various tools required for pdf file scraping or to extract the data from the documents.
+
+**28/03/2022**
+* tried some useful ways to extract the data from the pdf using python.
+* learnt a little about pdfminer library .
+* extracted the coordinates of the words using pdfminer.
+
+**29/03/2022**
+* read some things about data scrubbing(cleaning, wrangling,etc)
+* looked for courses for data analysis i.e, to clean data and deal with the missing values, to manipulate data and summarize.  
