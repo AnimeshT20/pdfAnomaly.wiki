@@ -19,5 +19,5 @@
 * extracted the coordinates of the words using pdfminer.
 
 **29/03/2022**
-* read some things about data scrubbing(cleaning, wrangling,etc)
+* read about data scrubbing(cleaning, wrangling,etc)
 * looked for courses for data analysis i.e, to clean data and deal with the missing values, to manipulate data and summarize.  
