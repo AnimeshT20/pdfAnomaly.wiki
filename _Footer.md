@@ -20,4 +20,31 @@
 
 **29/03/2022**
 * read about data scrubbing(cleaning, wrangling,etc)
-* looked for courses for data analysis i.e, to clean data and deal with the missing values, to manipulate data and summarize.  
+* looked for courses for data analysis i.e, to clean data and deal with the missing values, to manipulate data and summarize. 
+
+**30/03/2022**
+* watched videos on pre-processing of data 
+* tried some examples
+
+**31/03/2022**
+* tried pre-processing of data required in the project
+* (failed attempt)
+
+**01/04/2022**
+* worked on pre-processing part.
+
+**03/04/2022 - 07/04/2022[got sick(bronchitis)]**
+
+**07/04/2022**
+* looked for a new approach to find the solution
+
+**08/04/2022 - 11/04/2022**
+* worked on that approach
+* got the wrong approach to the statement (requirement is different)
+
+**12/04/2022**
+* hopped back to the previous one and worked on the data.
+* explored the ML algorithms that would be suitable to model.(yet to know more)
+
+ 
+  
