@@ -46,5 +46,6 @@
 * hopped back to the previous one and worked on the data.
 * explored the ML algorithms that would be suitable to model.(yet to know more)
 
- 
+**13/04/2022**
+* got the structure of the data in a right order, working on the relative position of the text with the page. 
   
