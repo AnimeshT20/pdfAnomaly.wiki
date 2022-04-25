@@ -33,7 +33,7 @@
 **01/04/2022**
 * worked on pre-processing part.
 
-**03/04/2022 - 07/04/2022[got sick(bronchitis)]**
+**03/04/2022 - 07/04/2022[got sick]**
 
 **07/04/2022**
 * looked for a new approach to find the solution
