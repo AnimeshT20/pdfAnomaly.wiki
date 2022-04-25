@@ -48,4 +48,22 @@
 
 **13/04/2022**
 * got the structure of the data in a right order, working on the relative position of the text with the page. 
+
+**14/04/2022**
+* relative coordinates of all individual cells were retrieved. Algorithms feasible were selected.(doubts)
+
+**15/04/2022**
+* data cleaning (pre processing) 
+
+**21/04/2022**
+* pre processing required in a different manner, back to the zero.
+
+**22/04/2022**
+* changes were done in order to retrieve the data in columnar manner with the coordinates.
+
+**23/04/2022 - 24/04/2022**
+* extracting data from pdf in a required manner is a tougher job than expected.
+* worked on pre-processing part.
+* going too slow, not good.
+
   
