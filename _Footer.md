@@ -63,7 +63,9 @@
 
 **23/04/2022 - 24/04/2022**
 * extracting data from pdf in a required manner is a tougher job than expected.
-* worked on pre-processing part.
+* worked on that part.
 * going too slow, not good.
 
-  
+**25/04/2022-26/04/2022**
+* retrieved the data structure as required.
+* presented the ppt of work done till yet to the team members.
